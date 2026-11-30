@@ -1,0 +1,28 @@
+name: River Run checks
+on:
+  push:
+    paths: ['apps/river-run/**', '.github/workflows/river-run.yml', '.gitattributes']
+  pull_request:
+    paths: ['apps/river-run/**', '.github/workflows/river-run.yml', '.gitattributes']
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/river-run
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: apps/river-run/package-lock.json
+      - run: python3 build.py
+      - run: python3 -m unittest test_runner.py test_usb.py
+      - run: npm ci
+      - run: npm test
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser

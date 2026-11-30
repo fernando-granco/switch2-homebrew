@@ -1,0 +1,16 @@
+{
+  "artifact": "river-run.js",
+  "bytes": 31504,
+  "sha256": "b434bfa6fd3febd229b21f769ba80cb3d481d0080b8bdf8274ca87b11dcaf82d",
+  "sessionSeconds": 600,
+  "files": {
+    "model.js": "af73e7fe2d4a0443cc9516856307ca806973901d9e41d9cba64c7534c4e5f6ab",
+    "game.js": "03adaeff8c09ce893a007e9ceaa253ad1ece1bad0429330515a29de8d2bd1c79",
+    "build.py": "1eeac693ddbd5eb0d9ab7e59a14af43d265fa1ee6c3b6dcfeb319da59ce3a784",
+    "run.py": "a96683017269a35523cf4d60524898dee4af4685e50d838cd8b8d089f048a2ec",
+    "report_transport.py": "58e13dc0ff1300ab3bc48165937f3d62d8e91832daa7217f7ee0f665b820b615",
+    "usb_connection.py": "6fd0f1469fca4b553cf481bbbea3c04b87da586f570ba9b92163540fd7d43d20",
+    "usb_send.py": "7ed25575b6b4ffe9c6661b75b2dc12c4fef9a648acf2646a5905b99f73ffed57",
+    "vendor/manifest.json": "1760a03b61ea6fd09ed4e40a7fd47f835e096791336fd399201dfee9ddc27eb0"
+  }
+}

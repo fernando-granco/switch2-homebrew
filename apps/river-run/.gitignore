@@ -1,0 +1,13 @@
+reports/
+screenshots/desktop-session.json
+__pycache__/
+*.pyc
+node_modules/
+.usb-input-*.js
+
+# Only reviewed desktop previews belong in the repository.
+screenshots/*
+!screenshots/menu.png
+!screenshots/flight.png
+!screenshots/controls.png
+!screenshots/pause.png

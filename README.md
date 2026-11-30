@@ -20,6 +20,14 @@ An original tilt-maze game: roll a steel ball across 24 wooden boards by tilting
 
 [Run and build instructions](apps/timber-tilt/README.md) · [Ready-to-send JavaScript payload](apps/timber-tilt/dist/timber-tilt.js).
 
+### [River Run](apps/river-run/)
+
+A small vertical river-flight shooter: steer up a winding river, dodge the banks and shoot boats. Play with the controller, or steer with one finger while the other holds FIRE.
+
+![River Run](apps/river-run/screenshots/flight.png)
+
+[Run and build instructions](apps/river-run/README.md) · [Ready-to-send JavaScript payload](apps/river-run/dist/river-run.js).
+
 ## Tools
 
 ### [ESP USB-to-Wi-Fi Bridge](tools/esp-bridge/)
@@ -38,7 +46,7 @@ The optional PC bridge service lets payloads and GDB debugging share USB at the 
 
 ## License
 
-Each project includes its own license. Input Test is [MIT](apps/input-test/LICENSE), with separate [font/loader notices](apps/input-test/NOTICE.md). Timber Tilt is [MIT](apps/timber-tilt/LICENSE), with separate [notices](apps/timber-tilt/NOTICE.md). The ESP bridge is [GPL-2.0-or-later](tools/esp-bridge/LICENSE); its CivSwitch example has a separate [MIT license](tools/esp-bridge/licenses/CivSwitch-MIT.txt).
+Each project includes its own license. Input Test is [MIT](apps/input-test/LICENSE), with separate [font/loader notices](apps/input-test/NOTICE.md). Timber Tilt is [MIT](apps/timber-tilt/LICENSE), with separate [notices](apps/timber-tilt/NOTICE.md). River Run is [MIT](apps/river-run/LICENSE), with separate [notices](apps/river-run/NOTICE.md). The ESP bridge is [GPL-2.0-or-later](tools/esp-bridge/LICENSE); its CivSwitch example has a separate [MIT license](tools/esp-bridge/licenses/CivSwitch-MIT.txt).
 
 ## AI Disclaimer
 

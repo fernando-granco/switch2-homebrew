@@ -1,0 +1,9 @@
+{
+  "origin": "Byte-identical copies of libraries shipped with this repository's Switch Input Test (apps/input-test): InputAction adapter, hash-only native touch reader and profile, and the Pro ASCII1400 report transport. The touch profile contains hashes and offsets, not SDK code.",
+  "files": {
+    "civswitch-input.js": "3c89f2204987de7f0839fe0050f487c5e8a5120efb81a20e6313ec3355b87179",
+    "touch-native.js": "34654ae3cf9722ed598e9040b1947327982323ab66108e3f353bc1cc2616cda3",
+    "touch-profile.json": "7d020e107b881bf5d22a430fcbe9651bfe735357b08705840b4fbbba6300dc65",
+    "transport.js": "7896410ad9b99b68a0105eb366754b18a3088fed3d199356f05258b0a940e9c9"
+  }
+}
